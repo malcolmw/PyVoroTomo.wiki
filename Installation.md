@@ -1,0 +1,62 @@
+# Dependencies
+PyVoroTomo depends on a few external packages:
+1. cython (>=0.29.14)
+1. mpi4py (==3.0.3)
+1. numpy (>=1.18.1)
+1. pandas (>=1.0.3)
+1. pykonal (>=0.2.3)
+1. pytables (>=3.6.1)
+1. scipy (>=1.4.1)
+
+# A - Installing on a cluster
+
+## A1 - Create base environment
+```bash
+bash-4.4$ conda create --name=pyvorotomo python=3.8
+bash-4.4$ conda activate pyvorotomo
+```
+
+## A2 - Install mpi4py
+*mpi4py* comes with its own implementation of **OpenMPI** when installed using **conda**, but you want to use the system-wide installation of MPI that should be available on your cluster. To link *mpi4py* with the MPI implementation available on your system, you need to use **pip**. First, you need to initialize your environment to make the **mpicc** wrapper available:
+
+```bash
+(pyvorotomo) bash-4.4$ source /path/to/system/mpi/setup.sh
+(pyvorotomo) bash-4.4$ export MPICC=$(which mpicc)
+```
+
+Now you can install *mpi4py* using **pip**:
+```bash
+(pyvorotomo) bash-4.4$ pip install mpi4py
+```
+
+## A3 - Install other dependencies available through **conda**
+
+```bash
+(pyvorotomo) bash-4.4$ conda install cython numpy pandas pytables scipy
+```
+
+## A4 - Install PyKonal
+
+## A5 - Install PyVoroTomo
+```bash
+(pyvorotomo) bash-4.4$ git clone git@github.com:malcolmw/PyVoroTomo.git
+(pyvorotomo) bash-4.4$ cd PyVoroTomo
+(pyvorotomo) bash-4.4$ pip install .
+```
+
+# B - Installing on a laptop or desktop
+
+## B1 - Create base environment
+```bash
+bash-4.4$ conda create --name=pyvorotomo python=3.8 cython mpi4py numpy pandas pytables scipy
+bash-4.4$ conda activate pyvorotomo
+```
+
+## B2 - Install PyKonal
+
+## B3 - Install PyVoroTomo
+```bash
+(pyvorotomo) bash-4.4$ git clone git@github.com:malcolmw/PyVoroTomo.git
+(pyvorotomo) bash-4.4$ cd PyVoroTomo
+(pyvorotomo) bash-4.4$ pip install .
+```
