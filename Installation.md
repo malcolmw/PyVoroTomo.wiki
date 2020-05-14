@@ -1,14 +1,21 @@
+# Table of Contents
+1. [Dependencies](#dependencies)
+1. [Installing on a cluster](#a---installing-on-a-cluster)
+1. [Installing on a desktop/laptop](#b---installing-on-a-desktop-or-laptop)
+
 # Dependencies
 PyVoroTomo depends on a few external packages:
-1. cython (>=0.29.14)
-1. h5py (>= 2.10.0)
-1. KDEpy (>= 1.0.3)
-1. mpi4py (==3.0.3)
-1. numpy (>=1.18.1)
-1. pandas (>=1.0.3)
-1. pykonal (>=0.2.3)
-1. pytables (>=3.6.1)
-1. scipy (>=1.4.1)
+| Package  | Version    |
+|----------|------------|
+| cython   | >= 0.29.14 |
+| h5py     | >= 2.10.0  |
+| KDEpy    | >= 1.0.3   |
+| mpi4py   | == 3.0.3   |
+| numpy    | >= 1.18.1  |
+| pandas   | >= 1.0.3   |
+| pykonal  | >= 0.2.3   |
+| pytables | >= 3.6.1   |
+| scipy    | >= 1.4.1   |
 
 # A - Installing on a cluster
 
@@ -57,7 +64,7 @@ Now you can install *mpi4py* using **pip**:
 (pyvorotomo) bash-4.4$ pip install .
 ```
 
-# B - Installing on a laptop or desktop
+# B - Installing on a desktop or laptop
 
 ## B1 - Create base environment with dependencies
 ```bash
