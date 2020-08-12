@@ -32,6 +32,10 @@ bash-4.4$ conda activate pyvorotomo
 (pyvorotomo) bash-4.4$ source /path/to/system/mpi/setup.sh
 (pyvorotomo) bash-4.4$ export MPICC=$(which mpicc)
 ```
+Note: On discovery.usc.edu I also executed
+```bash
+(pyvorotomo) bash-4.4$ export CC=$(which mpicc)
+```
 
 Now you can install *mpi4py* using **pip**:
 ```bash
